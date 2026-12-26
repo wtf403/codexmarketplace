@@ -1,0 +1,50 @@
+{
+  "name": "codexmarketplace",
+  "interface": {
+    "displayName": "Codex Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "remote",
+      "source": {
+        "source": "git-subdir",
+        "url": "git@github.com:wtf403/gpt-remote.git",
+        "path": "./portable/remote-desktop/plugin",
+        "sha": "c8ef0f61b54465ddd20b5f18f2998dcc76b9c2c1"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "wtfactory",
+      "source": {
+        "source": "git-subdir",
+        "url": "git@github.com:wtf403/wtfactory.git",
+        "path": "./plugin/desktop",
+        "sha": "695bbc528c70f1156d60704b58f84e6233a3ea96"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "dotomation-desktop",
+      "source": {
+        "source": "git-subdir",
+        "url": "git@github.com:wtf403/dotomation.git",
+        "path": "./portable/dotomation-desktop/plugin",
+        "sha": "ecd4b9ce68cf413cf5cf14d9b9294f7c46d57617"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
