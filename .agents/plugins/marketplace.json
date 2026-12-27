@@ -59,6 +59,20 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "waypoint-desktop",
+      "source": {
+        "source": "git-subdir",
+        "url": "git@github.com:wtf403/waypoint-services.git",
+        "path": "./plugin/desktop",
+        "sha": "e2eaa193a2e60b2f69d68fa2ca0fa0d94888237c"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
