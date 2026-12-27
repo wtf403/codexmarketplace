@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "git@github.com:wtf403/gpt-remote.git",
         "path": "./portable/remote-desktop/plugin",
-        "sha": "43de4ef2baee82ee969152b366fc067e75d1d3e4"
+        "sha": "5e92dfb752f758de8197eaf5407ccb1b3453389a"
       },
       "policy": {
         "installation": "AVAILABLE",
