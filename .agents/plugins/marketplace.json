@@ -45,6 +45,20 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "excalidrop",
+      "source": {
+        "source": "git-subdir",
+        "url": "git@github.com:wtf403/excalidrop.git",
+        "path": "./portable/excalidrop-desktop/plugin",
+        "sha": "a01ad70b880007302daa1a53966bf8418de28fca"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
