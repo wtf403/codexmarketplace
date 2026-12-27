@@ -24,7 +24,7 @@
         "source": "git-subdir",
         "url": "git@github.com:wtf403/wtfactory.git",
         "path": "./plugin/desktop",
-        "sha": "aecffb6d27192686417bcc65fed234c7967092d3"
+        "sha": "fdff02af63d32b833203b86f52bf707a5eafedaf"
       },
       "policy": {
         "installation": "AVAILABLE",
