@@ -80,7 +80,7 @@
         "source": "git-subdir",
         "url": "git@github.com:wtf403/coolify-plugin.git",
         "path": "./portable/coolify-desktop/plugin",
-        "sha": "b006e3482436319f85ff7c98804dde1b9ef969bb"
+        "sha": "a04e8782d8bd7b83bc15568e03f7ebf4afa0387a"
       },
       "policy": {
         "installation": "AVAILABLE",
