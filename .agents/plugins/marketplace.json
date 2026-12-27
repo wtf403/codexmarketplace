@@ -66,7 +66,7 @@
         "source": "git-subdir",
         "url": "git@github.com:wtf403/waypoint-services.git",
         "path": "./plugin/desktop",
-        "sha": "749c6f93ee9b42a89875cd4203bb598d25b9a33b"
+        "sha": "eaff68c985d09b74aee7365c6e6a1b60b0040a02"
       },
       "policy": {
         "installation": "AVAILABLE",
